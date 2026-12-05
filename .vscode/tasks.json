@@ -1,0 +1,18 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run College SMS Backend",
+			"type": "shell",
+			"command": "C:\\Users\\guttu\\.maven\\apache-maven-3.10.1\\bin\\mvn.cmd",
+			"args": [
+				"-f",
+				"backend\\pom.xml",
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
