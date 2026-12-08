@@ -114,3 +114,4 @@ CRUD students and teachers > start session, scan, scan again (expect 409), close
   (also enforced by a unique database constraint).
 - Percentage = classes attended / classes held for the student's own department, year and section, overall and per subject.
 - QR attendance is for classroom sessions only; events have no attendance.
+# Student-Management-System
